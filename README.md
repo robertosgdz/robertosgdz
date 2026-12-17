@@ -1,45 +1,29 @@
 # Hola, soy Roberto Segado Díaz 👋
 
-**Desarrollador y Analista Junior** con un perfil tecnológico híbrido. Combino una sólida base en **Desarrollo de Software y Web** con competencias artísticas en **Diseño 3D**.
+**Desarrollador Full Stack | IA y Big Data** · Cartagena (Murcia)
 
-Actualmente, estoy llevando mi carrera al siguiente nivel especializándome en **Inteligencia Artificial y Big Data** (Instituto Carlos III), buscando integrar el análisis de datos y la automatización en soluciones digitales creativas.
+Desarrollador Full Stack con experiencia en PHP, JavaScript, WordPress y Zoho CRM, y máster en Inteligencia Artificial y Big Data. Aprendo rápido, me adapto bien y trabajo cómodo en equipo.
 
-## 🚀 En qué destaco
-- **Perfil 360º:** Capacidad para entender el ciclo completo del dato: desde su arquitectura (Backend/SQL), su procesamiento (Python/IA) hasta su visualización (Frontend/3D).
-- **Desarrollo Full Stack:** Creación de interfaces con **HTML5, CSS3, JS** y lógica de negocio con **C# (.NET)** y **PHP**.
-- **Datos e IA:** Bases de datos **MySQL**, **PostgreSQL** y **SQLite**, pipelines con **pandas** y aplicaciones con modelos de IA locales y en la nube.
-- **Creatividad Técnica:** Uso de **Blender** y **Substance Painter** para aportar valor visual y espacial a los proyectos.
+## 💼 Experiencia
 
-## 🧩 Stack Tecnológico
+**Grupo IOE, UNADE — Desarrollador Full Stack** · *Junio 2026 – Diciembre 2026*
+- Soporte y desarrollo en la plataforma Moodle de la universidad.
+- Mejoras continuas y automatizaciones en Zoho CRM para toda la empresa.
+- Tecnologías: PHP, JavaScript y Zoho Deluge.
 
-### 💻 Data & Software (IA/Big Data)
-- **Lenguajes:** Python (Data/IA), C# (.NET), JavaScript (ES6+), PHP
-- **Backend:** ASP.NET Core, FastAPI, APIs REST con JWT, Entity Framework Core
-- **IA:** LangChain y LangGraph, RAG, MCP, modelos locales (LM Studio, Ollama), Azure AI Document Intelligence
-- **Datos:** MySQL, PostgreSQL, SQLite, pandas, Parquet
-- **Herramientas:** Docker, .NET MAUI, WPF, RabbitMQ, Git y GitHub Actions
+**aseofi — Desarrollador Web** · *Enero 2026*
+- Desarrollo y puesta en producción de la web corporativa ([aseofi.com](https://aseofi.com)) con Astro, desplegada en Firebase Hosting.
 
-### 🌐 Web & Frontend
-- **Core:** HTML5, CSS3, JavaScript, TypeScript, React
-- **CMS:** WordPress (Desarrollo de temas y plugins a medida)
-- **Diseño:** UX/UI, Prototipado, Documentación técnica
-
-### 🎨 3D & CGI
-- **Software:** Blender, Substance Painter
-- **Skills:** Modelado, Rigging, Texturizado, Animación
-
-## 💼 Experiencia Destacada
-**CentralisFarma — Desarrollador de Aplicaciones (Prácticas Duales)**
-*(Oct 2024 – Jun 2025)*
-- **Desarrollo Web:** Diseño e implementación de portales corporativos híbridos (WordPress + Código a medida).
-- **Optimización Logística:** Colaboración técnica en el sistema de gestión de almacén, analizando flujos de trabajo para mejorar la eficiencia y el control de stock.
+**CentralisFarma — Desarrollador Full Stack** · *Octubre 2024 – Junio 2025*
+- Web corporativa ([centralisfarma.com](https://www.centralisfarma.com)) en WordPress con plugins y funcionalidades a medida en PHP.
+- Mejora de los procesos internos de gestión de stock y del flujo de trabajo.
 
 ## 🧪 Proyectos destacados
 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
 | [Emisiones África](https://github.com/robertosgdz/GreenHouseGasSolution) | API con inicio de sesión, datos en memoria o MySQL y un chat MCP que combina reglas e IA local, con clientes de consola, WPF y MAUI | C#, ASP.NET Core, JWT, EF Core, MySQL, MCP, MAUI, WPF |
-| [Agente RPA](https://github.com/robertosgdz/LANGCHAIN) | Entiende peticiones en lenguaje natural y las ejecuta en una aplicación web real con un navegador automatizado | Python, LangGraph, RAG, Playwright, FastAPI, MAUI |
+| [Agente RPA + RAG](https://github.com/robertosgdz/LANGCHAIN) | Entiende peticiones en lenguaje natural y las ejecuta en una aplicación web real con un navegador automatizado | Python, LangGraph, RAG, Playwright, FastAPI, MAUI |
 | [Analítica de una tienda online](https://github.com/robertosgdz/analitica-tienda-online) | Pipeline de datos y panel web con 2,7 millones de eventos reales | Python, pandas, SQLite, Parquet |
 | [Facturas a Excel](https://github.com/robertosgdz/Facturas_Excel) | Lee facturas en PDF, valida NIF e importes junto al documento y las exporta a Excel | Python, FastAPI, React, TypeScript, Azure AI |
 | [OCR Facturas](https://github.com/robertosgdz/OCRFacturasMAUI) | App de móvil y escritorio que lee facturas y tickets desde una foto o un PDF | C#, .NET MAUI, Azure AI, PostgreSQL |
@@ -47,20 +31,26 @@ Actualmente, estoy llevando mi carrera al siguiente nivel especializándome en *
 
 Todos incluyen instrucciones de instalación y capturas, y la mayoría tests automáticos.
 
-## 🌐 Webs publicadas
-- 💊 **FarmaFinder** — [Ver proyecto](https://farmafinder.maausk.tech/)
-- 🏢 **CentralisFarma** — [Ver sitio](https://www.centralisfarma.com/)
-- 👁️ **CentralisVision** — [Ver sitio](https://centralisvision.com/)
+## 🧩 Conocimientos
+
+- **Lenguajes:** Python, Java, JavaScript, C#, PHP, Dart.
+- **Frontend y CMS:** HTML5, CSS3, JavaScript, WordPress, Astro.
+- **Full Stack y móvil:** integración de frontend con lógica de servidor y bases de datos; apps móviles a medida con Flutter y Dart, y multiplataforma con .NET MAUI.
+- **Datos y Big Data:** SQL, MySQL, PostgreSQL, SQLite, Apache Spark, HDFS, Airflow, Kafka, Parquet, MinIO, Superset.
+- **IA y LLMs:** LangChain, LangGraph, ChromaDB, Ollama, LM Studio, Groq, Azure Document Intelligence.
+- **Integración:** RabbitMQ, MQTT, Node-RED, Zoho Deluge.
+- **Producto:** desarrollo de interfaces web, personalización de funcionalidades, documentación técnica, Zoho CRM.
+- **Diseño y animación 3D:** modelado de personajes y escenarios, blocking y retopología; texturizado y render con Substance Painter y Blender; postproducción.
 
 ## 🎓 Formación
-- **Máster en IA y Big Data** — Instituto Carlos III (En curso)
-- **Grado en Desarrollo de Aplicaciones Web** — UCAM
-- **Grado en Animación y Diseño 3D** — UMU
+
+- **Máster en Inteligencia Artificial y Big Data** — CIFP Carlos III (2025-2026)
+- **Grado en Desarrollo de Aplicaciones Web** — UCAM (2023-2025)
+- **Grado en Animación y Diseño 3D** — Universidad de Murcia (2019-2022)
+
+**Idiomas:** castellano (nativo) e inglés (nivel medio).
 
 ## 📫 Contacto
-- 💼 LinkedIn: [linkedin.com/in/robertosegd](https://www.linkedin.com/in/robertosegd)
-- 🐙 GitHub:  [@robertosgdz](https://github.com/robertosgdz)
-- 📧 Email:   robertosegadodiaz@gmail.com
 
----
-> *"Disponible para incorporarme de inmediato a equipos de desarrollo, aportando versatilidad técnica y compromiso con los objetivos del proyecto."*
+- 💼 LinkedIn: [linkedin.com/in/robertosegd](https://www.linkedin.com/in/robertosegd)
+- 📧 Email: robertosegadodiaz@gmail.com
