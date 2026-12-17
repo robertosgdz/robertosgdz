@@ -28,6 +28,7 @@ Desarrollador Full Stack con experiencia en PHP, JavaScript, WordPress y Zoho CR
 | [Facturas a Excel](https://github.com/robertosgdz/Facturas_Excel) | Lee facturas en PDF, valida NIF e importes junto al documento y las exporta a Excel | Python, FastAPI, React, TypeScript, Azure AI |
 | [OCR Facturas](https://github.com/robertosgdz/OCRFacturasMAUI) | App de móvil y escritorio que lee facturas y tickets desde una foto o un PDF | C#, .NET MAUI, Azure AI, PostgreSQL |
 | [Labstock](https://github.com/robertosgdz/labstock) | App móvil a medida para el inventario de un laboratorio: escáner de códigos de barras, alertas de stock y exportación a Excel | Flutter, Dart, SQLite, Provider |
+| [PFarma](https://github.com/robertosgdz/ProyectoFarma) | Aplicación web a medida para gestionar el catálogo y los pedidos de una farmacia, con búsqueda, formularios validados y medidas de seguridad | PHP, MySQL, MVC, Bootstrap, Docker |
 | [Debate entre dos IA](https://github.com/robertosgdz/debate-ia-rabbitmq) | Dos IA locales debaten un tema, cada una en su ventana, con mensajes cifrados | C#, .NET MAUI, RabbitMQ, LM Studio |
 
 Todos incluyen instrucciones de instalación y capturas, y la mayoría tests automáticos.
